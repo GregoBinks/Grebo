@@ -1,0 +1,12 @@
+Liste d'idées :
+
+-	Le programme principal fonctionnera sur un serveur
+-	Le programme principal ne sera pas utilisable depuis l'interface graphique
+
+-	L'interface graphique sera une partie à part du programme principal, elle utilisera les données de celle-ci disponible sur une base de données
+
+-	La base de données sera une partie à part sur le serveur
+
+-	Chaque module de contrôle domotique sera géré par un même "Gardien"
+-	Le Gardien sera l'élément qui communiquera avec le programme principal, en faisant l'intermédiaire des modules domotiques
+
